@@ -7,10 +7,9 @@
   <meta name="description" content="Log in to manage your digital business card.">
   <meta name="theme-color" content="#30241E">
   <link rel="icon" href="assets/images/favicon.png">
-  <script>(function(){var t;try{t=localStorage.getItem('vbc-theme')}catch(e){}document.documentElement.setAttribute('data-theme',t||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'))})();</script>
-  <link rel="stylesheet" href="assets/css/fonts.css">
-  <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+  
   <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js"></script>
 </head>
 <body>
 
@@ -21,7 +20,7 @@
       <img class="logo-for-light" src="assets/images/logo-light.png" alt="Virtual Business Card India">
       <img class="logo-for-dark" src="assets/images/logo-dark.png" alt="Virtual Business Card India">
     </a>
-    <ul class="nav-links">
+    <ul class="nav-links"><li class="nav-lens" aria-hidden="true"></li>
       <li><a href="index.html#features">Features</a></li>
       <li><a href="index.html#designs">Designs</a></li>
       <li><a href="index.html#nfc">NFC Card</a></li>
@@ -47,7 +46,91 @@
   <section class="auth-visual">
     <h1>Welcome back</h1>
     <p>Manage your cards, reply to enquiries and keep your business profile fresh.</p>
-    <div class="fan" id="fan" aria-hidden="true"></div>
+    <div class="fan" id="fan" aria-hidden="true"><div class="fan-card">
+  <article class="vcard t-gold local-style-1" aria-label="Royal Gold card layout">
+    <header class="vc-head">
+      <div class="vc-avatar">AK</div>
+      <div class="vc-name" data-bind="name">Aarav Kapoor</div>
+      <div class="vc-role" data-bind="role">Creative Director</div>
+      <span class="vc-co" data-bind="company">Northstar Studio</span>
+      <div class="vc-actions">
+        <span><i class="fa-solid fa-phone"></i></span>
+        <span><i class="fa-brands fa-whatsapp"></i></span>
+        <span><i class="fa-solid fa-envelope"></i></span>
+        <span><i class="fa-solid fa-location-dot"></i></span>
+      </div>
+    </header>
+    <div class="vc-body">
+      <div class="vc-save"><i class="fa-solid fa-address-book"></i> Save to contacts</div>
+      <div class="vc-row"><i class="fa-solid fa-phone"></i><span data-bind="phone">+91 98111 20304</span></div>
+      <div class="vc-row"><i class="fa-solid fa-envelope"></i><span data-bind="email">aarav@northstar.studio</span></div>
+      <div class="vc-row"><i class="fa-solid fa-globe"></i><span data-bind="web">northstar.studio</span></div>
+      <div class="vc-row"><i class="fa-solid fa-location-dot"></i><span data-bind="city">Mumbai</span></div>
+    </div>
+    <nav class="vc-nav" aria-hidden="true">
+      <span><i class="fa-solid fa-house"></i>Home</span>
+      <span><i class="fa-solid fa-bag-shopping"></i>Products</span>
+      <span><i class="fa-solid fa-images"></i>Gallery</span>
+      <span><i class="fa-solid fa-indian-rupee-sign"></i>Pay</span>
+      <span><i class="fa-solid fa-comment-dots"></i>Enquiry</span>
+    </nav>
+  </article></div><div class="fan-card">
+  <article class="vcard t-classic local-style-2" aria-label="Harbour Blue card layout">
+    <header class="vc-head">
+      <div class="vc-avatar">RM</div>
+      <div class="vc-name" data-bind="name">Rohan Mehta</div>
+      <div class="vc-role" data-bind="role">Managing Director</div>
+      <span class="vc-co" data-bind="company">Mehta Exports</span>
+      <div class="vc-actions">
+        <span><i class="fa-solid fa-phone"></i></span>
+        <span><i class="fa-brands fa-whatsapp"></i></span>
+        <span><i class="fa-solid fa-envelope"></i></span>
+        <span><i class="fa-solid fa-location-dot"></i></span>
+      </div>
+    </header>
+    <div class="vc-body">
+      <div class="vc-save"><i class="fa-solid fa-address-book"></i> Save to contacts</div>
+      <div class="vc-row"><i class="fa-solid fa-phone"></i><span data-bind="phone">+91 98250 11223</span></div>
+      <div class="vc-row"><i class="fa-solid fa-envelope"></i><span data-bind="email">rohan@mehtaexports.in</span></div>
+      <div class="vc-row"><i class="fa-solid fa-globe"></i><span data-bind="web">mehtaexports.in</span></div>
+      <div class="vc-row"><i class="fa-solid fa-location-dot"></i><span data-bind="city">Ahmedabad</span></div>
+    </div>
+    <nav class="vc-nav" aria-hidden="true">
+      <span><i class="fa-solid fa-house"></i>Home</span>
+      <span><i class="fa-solid fa-bag-shopping"></i>Products</span>
+      <span><i class="fa-solid fa-images"></i>Gallery</span>
+      <span><i class="fa-solid fa-indian-rupee-sign"></i>Pay</span>
+      <span><i class="fa-solid fa-comment-dots"></i>Enquiry</span>
+    </nav>
+  </article></div><div class="fan-card">
+  <article class="vcard t-neon local-style-3" aria-label="Night Signal card layout">
+    <header class="vc-head">
+      <div class="vc-avatar">KR</div>
+      <div class="vc-name" data-bind="name">Kabir Rao</div>
+      <div class="vc-role" data-bind="role">App Developer</div>
+      <span class="vc-co" data-bind="company">Pixelforge Labs</span>
+      <div class="vc-actions">
+        <span><i class="fa-solid fa-phone"></i></span>
+        <span><i class="fa-brands fa-whatsapp"></i></span>
+        <span><i class="fa-solid fa-envelope"></i></span>
+        <span><i class="fa-solid fa-location-dot"></i></span>
+      </div>
+    </header>
+    <div class="vc-body">
+      <div class="vc-save"><i class="fa-solid fa-address-book"></i> Save to contacts</div>
+      <div class="vc-row"><i class="fa-solid fa-phone"></i><span data-bind="phone">+91 97380 55012</span></div>
+      <div class="vc-row"><i class="fa-solid fa-envelope"></i><span data-bind="email">kabir@pixelforge.dev</span></div>
+      <div class="vc-row"><i class="fa-solid fa-globe"></i><span data-bind="web">pixelforge.dev</span></div>
+      <div class="vc-row"><i class="fa-solid fa-location-dot"></i><span data-bind="city">Bengaluru</span></div>
+    </div>
+    <nav class="vc-nav" aria-hidden="true">
+      <span><i class="fa-solid fa-house"></i>Home</span>
+      <span><i class="fa-solid fa-bag-shopping"></i>Products</span>
+      <span><i class="fa-solid fa-images"></i>Gallery</span>
+      <span><i class="fa-solid fa-indian-rupee-sign"></i>Pay</span>
+      <span><i class="fa-solid fa-comment-dots"></i>Enquiry</span>
+    </nav>
+  </article></div></div>
   </section>
 
   <section class="auth-main">
@@ -89,12 +172,12 @@
           <div class="err">Enter your 10-digit mobile number.</div>
         </div>
         <div id="otpBoxes" hidden>
-          <p class="sub" style="margin:0 0 12px">Enter the 6-digit code we sent by SMS.</p>
+          <p class="sub local-style-4">Enter the 6-digit code we sent by SMS.</p>
           <div class="otp" role="group" aria-label="One-time code">
             <input inputmode="numeric" maxlength="1" aria-label="Digit 1"><input inputmode="numeric" maxlength="1" aria-label="Digit 2"><input inputmode="numeric" maxlength="1" aria-label="Digit 3"><input inputmode="numeric" maxlength="1" aria-label="Digit 4"><input inputmode="numeric" maxlength="1" aria-label="Digit 5"><input inputmode="numeric" maxlength="1" aria-label="Digit 6">
           </div>
         </div>
-        <button class="btn btn-block" type="submit" id="otpBtn">Send code <i class="fa-solid fa-paper-plane"></i></button>
+        <button class="btn btn-block" type="submit" id="otpBtn"><span>Send code</span> <i class="fa-solid fa-paper-plane"></i></button>
       </form>
 
       <p class="auth-switch">New here? <a href="register.html">Start your free trial</a></p>
@@ -103,8 +186,8 @@
 </main>
 
 <a class="wa-float" href="https://wa.me/919824773136" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
-<script src="assets/js/cards.js"></script>
-<script src="assets/js/main.js"></script>
-<script src="assets/js/auth.js"></script>
+<div class="toast" role="status"><i class="fa-solid fa-circle-check"></i><span></span></div>
+<template id="rippleTemplate"><span class="ripple"></span></template>
+
 </body>
 </html>

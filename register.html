@@ -7,10 +7,9 @@
   <meta name="description" content="Create your digital business card in minutes.">
   <meta name="theme-color" content="#30241E">
   <link rel="icon" href="assets/images/favicon.png">
-  <script>(function(){var t;try{t=localStorage.getItem('vbc-theme')}catch(e){}document.documentElement.setAttribute('data-theme',t||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'))})();</script>
-  <link rel="stylesheet" href="assets/css/fonts.css">
-  <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+  
   <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js"></script>
 </head>
 <body>
 
@@ -21,7 +20,7 @@
       <img class="logo-for-light" src="assets/images/logo-light.png" alt="Virtual Business Card India">
       <img class="logo-for-dark" src="assets/images/logo-dark.png" alt="Virtual Business Card India">
     </a>
-    <ul class="nav-links">
+    <ul class="nav-links"><li class="nav-lens" aria-hidden="true"></li>
       <li><a href="index.html#features">Features</a></li>
       <li><a href="index.html#designs">Designs</a></li>
       <li><a href="index.html#nfc">NFC Card</a></li>
@@ -125,7 +124,7 @@
 
         <div class="field">
           <label for="rGst">GST number</label>
-          <div class="control"><i class="fa-solid fa-receipt"></i><input id="rGst" type="text" placeholder="e.g. 24ABCDE1234F1Z5" maxlength="15" style="text-transform:uppercase"></div>
+          <div class="control"><i class="fa-solid fa-receipt"></i><input id="rGst" type="text" placeholder="e.g. 24ABCDE1234F1Z5" maxlength="15" class="local-style-28"></div>
         </div>
         <div class="field">
           <label for="rAddress">Address</label>
@@ -146,15 +145,16 @@
           <div class="control"><i class="fa-solid fa-hashtag"></i><input id="rPin" type="text" placeholder="6-digit pincode" inputmode="numeric" maxlength="6" autocomplete="postal-code"></div>
         </div>
 
+      <p class="agree">By creating an account you agree to our <a href="terms-and-conditions.html">Terms &amp; conditions</a> and <a href="privacy-policy.html">Privacy policy</a>.</p>
       <button class="btn btn-block" type="submit">Start free trial <span class="tap"><i class="fa-solid fa-wifi fa-rotate-90"></i></span></button>
       <p class="auth-switch">Already registered? <a href="login.html">Log in</a></p>
     </form>
   </section>
-</main>
+<template id="layoutNames"><span data-layout="101">Harbour Blue</span><span data-layout="102">Saffron Split</span><span data-layout="103">Royal Gold</span><span data-layout="104">Paper White</span><span data-layout="105">Night Signal</span><span data-layout="106">Leaf Arch</span><span data-layout="107">Graphite Band</span><span data-layout="108">Rose Clinic</span><span data-layout="109">Teal Clinic</span><span data-layout="110">Ink Minimal</span><span data-layout="111">Indigo Split</span><span data-layout="112">Spice Band</span></template></main>
 
 <a class="wa-float" href="https://wa.me/919824773136" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
-<script src="assets/js/cards.js"></script>
-<script src="assets/js/main.js"></script>
-<script src="assets/js/auth.js"></script>
+<div class="toast" role="status"><i class="fa-solid fa-circle-check"></i><span></span></div>
+<template id="rippleTemplate"><span class="ripple"></span></template>
+
 </body>
 </html>

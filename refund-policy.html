@@ -7,10 +7,9 @@
   <meta name="description" content="Our refund and cancellation policy.">
   <meta name="theme-color" content="#30241E">
   <link rel="icon" href="assets/images/favicon.png">
-  <script>(function(){var t;try{t=localStorage.getItem('vbc-theme')}catch(e){}document.documentElement.setAttribute('data-theme',t||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'))})();</script>
-  <link rel="stylesheet" href="assets/css/fonts.css">
-  <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+  
   <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js"></script>
 </head>
 <body>
 
@@ -21,7 +20,7 @@
       <img class="logo-for-light" src="assets/images/logo-light.png" alt="Virtual Business Card India">
       <img class="logo-for-dark" src="assets/images/logo-dark.png" alt="Virtual Business Card India">
     </a>
-    <ul class="nav-links">
+    <ul class="nav-links"><li class="nav-lens" aria-hidden="true"></li>
       <li><a href="index.html#features">Features</a></li>
       <li><a href="index.html#designs">Designs</a></li>
       <li><a href="index.html#nfc">NFC Card</a></li>
@@ -45,7 +44,7 @@
 </header>
 <main class="legal-page">
   <section class="container legal-hero">
-    <nav class="legal-tabs" aria-label="Legal pages"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html" aria-current="page">Refunds</a></nav>
+    
     <h1>Refund policy</h1>
     <p class="updated">Last updated: 27 November 2026</p>
     <div class="legal-summary">
@@ -54,12 +53,7 @@
     </div>
   </section>
   <div class="container art-layout">
-    <aside class="art-side">
-      <div class="toc-box">
-        <b>On this page</b>
-        <ol id="legalToc"></ol>
-      </div>
-    </aside>
+    
     <article class="art-main">
       <div class="prose">
         <h2>Free trial first</h2>
@@ -129,11 +123,11 @@
       <div>
         <h4>Legal</h4>
         <ul class="footer-links">
-          <li><a href="privacy.html">Privacy policy</a></li>
-          <li><a href="terms.html">Terms and conditions</a></li>
-          <li><a href="refund.html" aria-current="page">Refund policy</a></li>
+          <li><a href="privacy-policy.html">Privacy policy</a></li>
+          <li><a href="terms-and-conditions.html">Terms and conditions</a></li>
+          <li><a href="refund-policy.html" aria-current="page">Refund policy</a></li>
         </ul>
-        <h4 style="margin-top:26px">Popular searches</h4>
+        <h4 class="local-style-11">Popular searches</h4>
         <div class="tags">
           <a href="#">VB card</a><a href="#">E-card</a><a href="#">Digital visiting card</a><a href="#">NFC business card</a>
         </div>
@@ -142,7 +136,7 @@
     <div class="footer-bottom">
       <span>© <span data-year>2026</span> VB India. All rights reserved.</span>
       <nav class="footer-legal" aria-label="Legal">
-        <a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a>
+        <a href="privacy-policy.html">Privacy policy</a><a href="terms-and-conditions.html">Terms &amp; conditions</a><a href="refund-policy.html">Refund policy</a>
       </nav>
       <span>Made in Ahmedabad, India</span>
     </div>
@@ -177,7 +171,8 @@
   </div>
 </div>
 
-<script src="assets/js/main.js"></script>
-<script src="assets/js/legal.js"></script>
+<div class="toast" role="status"><i class="fa-solid fa-circle-check"></i><span></span></div>
+<template id="rippleTemplate"><span class="ripple"></span></template>
+
 </body>
 </html>
