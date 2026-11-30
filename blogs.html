@@ -7,10 +7,9 @@
   <meta name="description" content="Ideas and guides for growing your business with a digital card.">
   <meta name="theme-color" content="#30241E">
   <link rel="icon" href="assets/images/favicon.png">
-  <script>(function(){var t;try{t=localStorage.getItem('vbc-theme')}catch(e){}document.documentElement.setAttribute('data-theme',t||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'))})();</script>
-  <link rel="stylesheet" href="assets/css/fonts.css">
-  <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+  
   <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js"></script>
 </head>
 <body>
 
@@ -21,7 +20,7 @@
       <img class="logo-for-light" src="assets/images/logo-light.png" alt="Virtual Business Card India">
       <img class="logo-for-dark" src="assets/images/logo-dark.png" alt="Virtual Business Card India">
     </a>
-    <ul class="nav-links">
+    <ul class="nav-links"><li class="nav-lens" aria-hidden="true"></li>
       <li><a href="index.html#features">Features</a></li>
       <li><a href="index.html#designs">Designs</a></li>
       <li><a href="index.html#nfc">NFC Card</a></li>
@@ -43,51 +42,108 @@
     </div>
   </div>
 </header>
-<main class="blog-page">
-  <section class="blog-hero">
-    <div class="container bh-grid">
+<main class="journal-page">
+  <section class="container journal-top">
+    <div class="jt-row">
       <div>
-        <a class="crumb" href="index.html"><i class="fa-solid fa-arrow-left"></i> Home</a>
-        <h1>Notes for businesses that want to be easy to reach</h1>
-        <p>Short, practical guides on digital cards, NFC, WhatsApp and turning more conversations into customers.</p>
-      </div>
-      <div class="bh-tools">
-        <label class="blog-search">
-          <i class="fa-solid fa-magnifying-glass"></i>
-          <input id="blogSearch" type="search" placeholder="Search articles" aria-label="Search articles">
-        </label>
-        <div class="blog-chips" id="blogChips" aria-label="Filter by topic"></div>
+        <span class="blog-eyebrow">THE VB JOURNAL</span>
+        <h1>Ideas for better <em>connections.</em></h1>
+        <p>Practical guides on digital cards, NFC, WhatsApp and turning more conversations into customers.</p>
       </div>
     </div>
   </section>
 
-  <section class="container blog-featured" id="blogFeatured" aria-label="Featured article"></section>
+  <section class="container journal">
+    <div>
+      <h2 class="blog-section-title">All articles</h2>
+      <ol class="j-list" id="blogList">
 
-  <section class="container blog-list">
-    <div class="bl-head">
-      <h2>All articles</h2>
-      <span id="blogCount"></span>
-    </div>
-    <div class="post-grid" id="blogGrid"></div>
-    <div class="blog-empty" id="blogEmpty" hidden>
-      <i class="fa-regular fa-folder-open"></i>
-      <b>No articles match your search</b>
-      <span>Try a different word, or choose All to see every article.</span>
-    </div>
-  </section>
-
-  <section class="section" style="padding-top:20px">
-    <div class="container">
-      <div class="cta-band">
-        <div>
-          <h2>Put these ideas to work</h2>
-          <p>Create your digital card in about ten minutes and share it today.</p>
-        </div>
-        <div class="btn-row">
-          <a href="register.html" class="btn btn-light">Start your free trial <span class="tap"><i class="fa-solid fa-wifi fa-rotate-90"></i></span></a>
-          <button class="btn btn-ghost" type="button" data-open-modal><i class="fa-solid fa-comments"></i> Talk to us</button>
-        </div>
+    <li class="j-row local-style-5">
+      <div class="j-date">18 Nov 2026</div>
+      <div class="j-thumb"><svg class="cover-art cv-stack" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration for Why your paper visiting card is quietly costing you customers"><rect width="800" height="500" fill="#D6B58C"/>
+      <g class="cv-a"><rect x="230" y="150" width="320" height="200" rx="18" fill="#96745B" transform="rotate(-14 390 250)"/></g>
+      <g class="cv-b"><rect x="250" y="150" width="320" height="200" rx="18" fill="#F5EEE6" transform="rotate(-4 410 250)"/></g>
+      <g class="cv-c"><rect x="270" y="150" width="320" height="200" rx="18" fill="#FFFFFF" transform="rotate(7 430 250)"/>
+        <line x1="300" y1="360" x2="420" y2="140" stroke="#96745B" stroke-width="4" transform="rotate(7 430 250)"/>
+        <circle cx="345" cy="278" r="16" fill="#96745B" transform="rotate(7 430 250)"/></g></svg></div>
+      <div class="j-info">
+        <div class="j-kicker"><span class="post-cat">Guides</span><span>5 min read</span></div>
+        <h3><a href="blog-detail.html?post=paper-visiting-cards-are-costing-you-customers">Why your paper visiting card is quietly costing you customers</a></h3>
+        <p>Paper cards get lost, go out of date and can&#39;t be forwarded. Here&#39;s what changes when your card becomes a link.</p>
+        <span class="j-more">Read article <i class="fa-solid fa-arrow-right"></i></span>
       </div>
+    </li>
+
+    <li class="j-row local-style-6">
+      <div class="j-date">10 Nov 2026</div>
+      <div class="j-thumb"><svg class="cover-art cv-waves" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration for How NFC business cards work, and why they don't need a battery"><rect width="800" height="500" fill="#30241E"/>
+      <g class="cv-a" fill="none" stroke="#D6B58C" stroke-width="18" stroke-linecap="round">
+        <path d="M400 190 a60 60 0 0 1 0 120"/><path d="M440 150 a110 110 0 0 1 0 200" opacity=".75"/><path d="M480 110 a160 160 0 0 1 0 280" opacity=".5"/></g>
+      <circle class="cv-b" cx="360" cy="250" r="26" fill="#D6B58C"/>
+      <rect class="cv-c" x="140" y="150" width="130" height="200" rx="22" fill="#96745B"/></svg></div>
+      <div class="j-info">
+        <div class="j-kicker"><span class="post-cat">Technology</span><span>4 min read</span></div>
+        <h3><a href="blog-detail.html?post=how-nfc-business-cards-work">How NFC business cards work, and why they don&#39;t need a battery</a></h3>
+        <p>A tiny chip, a phone and no app. A plain-language look at what happens when someone taps your card.</p>
+        <span class="j-more">Read article <i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+    </li>
+
+    <li class="j-row local-style-7">
+      <div class="j-date">29 Oct 2026</div>
+      <div class="j-thumb"><svg class="cover-art cv-grid" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration for 10 things to put on your digital business card"><rect width="800" height="500" fill="#F5EEE6"/><g class="cv-a"><rect x="110" y="80" width="40" height="40" rx="8" fill="#FFFFFF"/><rect x="210" y="80" width="40" height="40" rx="8" fill="#96745B"/><rect x="260" y="80" width="40" height="40" rx="8" fill="#96745B"/><rect x="360" y="80" width="40" height="40" rx="8" fill="#96745B"/><rect x="460" y="80" width="40" height="40" rx="8" fill="#96745B"/><rect x="610" y="80" width="40" height="40" rx="8" fill="#FFFFFF"/><rect x="660" y="80" width="40" height="40" rx="8" fill="#30241E"/><rect x="110" y="130" width="40" height="40" rx="8" fill="#30241E"/><rect x="210" y="130" width="40" height="40" rx="8" fill="#30241E"/><rect x="260" y="130" width="40" height="40" rx="8" fill="#30241E"/><rect x="310" y="130" width="40" height="40" rx="8" fill="#FFFFFF"/><rect x="360" y="130" width="40" height="40" rx="8" fill="#30241E"/><rect x="410" y="130" width="40" height="40" rx="8" fill="#30241E"/><rect x="460" y="130" width="40" height="40" rx="8" fill="#96745B"/><rect x="610" y="130" width="40" height="40" rx="8" fill="#30241E"/><rect x="110" y="180" width="40" height="40" rx="8" fill="#96745B"/><rect x="160" y="180" width="40" height="40" rx="8" fill="#30241E"/><rect x="360" y="180" width="40" height="40" rx="8" fill="#30241E"/><rect x="410" y="180" width="40" height="40" rx="8" fill="#96745B"/><rect x="460" y="180" width="40" height="40" rx="8" fill="#96745B"/><rect x="510" y="180" width="40" height="40" rx="8" fill="#96745B"/><rect x="660" y="180" width="40" height="40" rx="8" fill="#96745B"/><rect x="160" y="230" width="40" height="40" rx="8" fill="#30241E"/><rect x="210" y="230" width="40" height="40" rx="8" fill="#FFFFFF"/><rect x="310" y="230" width="40" height="40" rx="8" fill="#FFFFFF"/><rect x="360" y="230" width="40" height="40" rx="8" fill="#FFFFFF"/><rect x="610" y="230" width="40" height="40" rx="8" fill="#96745B"/><rect x="110" y="280" width="40" height="40" rx="8" fill="#96745B"/><rect x="160" y="280" width="40" height="40" rx="8" fill="#30241E"/><rect x="260" y="280" width="40" height="40" rx="8" fill="#FFFFFF"/><rect x="310" y="280" width="40" height="40" rx="8" fill="#96745B"/><rect x="510" y="280" width="40" height="40" rx="8" fill="#96745B"/><rect x="560" y="280" width="40" height="40" rx="8" fill="#96745B"/><rect x="660" y="280" width="40" height="40" rx="8" fill="#30241E"/><rect x="110" y="330" width="40" height="40" rx="8" fill="#30241E"/><rect x="160" y="330" width="40" height="40" rx="8" fill="#FFFFFF"/><rect x="510" y="330" width="40" height="40" rx="8" fill="#30241E"/><rect x="560" y="330" width="40" height="40" rx="8" fill="#96745B"/><rect x="660" y="330" width="40" height="40" rx="8" fill="#30241E"/><rect x="210" y="380" width="40" height="40" rx="8" fill="#30241E"/><rect x="460" y="380" width="40" height="40" rx="8" fill="#96745B"/><rect x="610" y="380" width="40" height="40" rx="8" fill="#FFFFFF"/><rect x="660" y="380" width="40" height="40" rx="8" fill="#30241E"/></g></svg></div>
+      <div class="j-info">
+        <div class="j-kicker"><span class="post-cat">Checklist</span><span>6 min read</span></div>
+        <h3><a href="blog-detail.html?post=what-to-put-on-your-digital-business-card">10 things to put on your digital business card</a></h3>
+        <p>A checklist for a card that answers customers&#39; questions before they have to call you.</p>
+        <span class="j-more">Read article <i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+    </li>
+
+    <li class="j-row local-style-8">
+      <div class="j-date">15 Oct 2026</div>
+      <div class="j-thumb"><svg class="cover-art cv-chat" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration for Using WhatsApp and a digital card to get more enquiries"><rect width="800" height="500" fill="#96745B"/>
+      <g class="cv-a"><rect x="150" y="110" width="330" height="80" rx="30" fill="#F5EEE6"/><rect x="180" y="140" width="200" height="14" rx="7" fill="#D6B58C"/></g>
+      <g class="cv-b"><rect x="320" y="215" width="330" height="80" rx="30" fill="#30241E"/><rect x="350" y="245" width="240" height="14" rx="7" fill="#D6B58C"/></g>
+      <g class="cv-c"><rect x="150" y="320" width="250" height="80" rx="30" fill="#F5EEE6"/><rect x="180" y="350" width="130" height="14" rx="7" fill="#96745B"/></g></svg></div>
+      <div class="j-info">
+        <div class="j-kicker"><span class="post-cat">Marketing</span><span>5 min read</span></div>
+        <h3><a href="blog-detail.html?post=whatsapp-and-digital-card-more-enquiries">Using WhatsApp and a digital card to get more enquiries</a></h3>
+        <p>Your customers already live on WhatsApp. Here&#39;s how to make your card do the selling inside every chat.</p>
+        <span class="j-more">Read article <i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+    </li>
+
+    <li class="j-row local-style-9">
+      <div class="j-date">30 Sept 2026</div>
+      <div class="j-thumb"><svg class="cover-art cv-pins" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration for QR codes for small shops: where to print them so people scan"><rect width="800" height="500" fill="#30241E"/>
+      <g class="cv-a"><rect x="300" y="110" width="200" height="200" rx="16" fill="#FFFFFF"/>
+        <rect x="320" y="130" width="50" height="50" rx="6" fill="#30241E"/><rect x="430" y="130" width="50" height="50" rx="6" fill="#30241E"/><rect x="320" y="240" width="50" height="50" rx="6" fill="#30241E"/>
+        <rect x="395" y="200" width="30" height="30" fill="#96745B"/><rect x="440" y="245" width="40" height="40" fill="#96745B"/></g>
+      <rect class="cv-b" x="250" y="340" width="300" height="46" rx="23" fill="#D6B58C"/>
+      <circle class="cv-c" cx="400" cy="110" r="14" fill="#D6B58C"/></svg></div>
+      <div class="j-info">
+        <div class="j-kicker"><span class="post-cat">Retail</span><span>4 min read</span></div>
+        <h3><a href="blog-detail.html?post=qr-codes-for-small-shops">QR codes for small shops: where to print them so people scan</a></h3>
+        <p>A QR code only works if people notice it. Simple places that get your card scanned every day.</p>
+        <span class="j-more">Read article <i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+    </li>
+
+    <li class="j-row local-style-10">
+      <div class="j-date">12 Sept 2026</div>
+      <div class="j-thumb"><svg class="cover-art cv-rings" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration for Trade fair checklist: collect leads without a stack of cards"><rect width="800" height="500" fill="#D6B58C"/>
+      <g class="cv-a" fill="none" stroke="#30241E" stroke-width="3" opacity=".55">
+        <circle cx="400" cy="250" r="70"/><circle cx="400" cy="250" r="120"/><circle cx="400" cy="250" r="170"/><circle cx="400" cy="250" r="220"/></g>
+      <circle class="cv-b" cx="400" cy="250" r="44" fill="#30241E"/>
+      <g class="cv-c"><circle cx="280" cy="150" r="18" fill="#96745B"/><circle cx="560" cy="330" r="22" fill="#FFFFFF"/><circle cx="530" cy="140" r="12" fill="#30241E"/></g></svg></div>
+      <div class="j-info">
+        <div class="j-kicker"><span class="post-cat">Events</span><span>6 min read</span></div>
+        <h3><a href="blog-detail.html?post=trade-fair-lead-checklist">Trade fair checklist: collect leads without a stack of cards</a></h3>
+        <p>How to use NFC and QR cards at exhibitions so every conversation turns into a contact you can follow up.</p>
+        <span class="j-more">Read article <i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+    </li></ol>
     </div>
   </section>
 </main>
@@ -132,11 +188,11 @@
       <div>
         <h4>Legal</h4>
         <ul class="footer-links">
-          <li><a href="privacy.html">Privacy policy</a></li>
-          <li><a href="terms.html">Terms and conditions</a></li>
-          <li><a href="refund.html">Refund policy</a></li>
+          <li><a href="privacy-policy.html">Privacy policy</a></li>
+          <li><a href="terms-and-conditions.html">Terms and conditions</a></li>
+          <li><a href="refund-policy.html">Refund policy</a></li>
         </ul>
-        <h4 style="margin-top:26px">Popular searches</h4>
+        <h4 class="local-style-11">Popular searches</h4>
         <div class="tags">
           <a href="#">VB card</a><a href="#">E-card</a><a href="#">Digital visiting card</a><a href="#">NFC business card</a>
         </div>
@@ -145,7 +201,7 @@
     <div class="footer-bottom">
       <span>© <span data-year>2026</span> VB India. All rights reserved.</span>
       <nav class="footer-legal" aria-label="Legal">
-        <a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a>
+        <a href="privacy-policy.html">Privacy policy</a><a href="terms-and-conditions.html">Terms &amp; conditions</a><a href="refund-policy.html">Refund policy</a>
       </nav>
       <span>Made in Ahmedabad, India</span>
     </div>
@@ -180,7 +236,8 @@
   </div>
 </div>
 
-<script src="assets/js/main.js"></script>
-<script src="assets/js/blogs.js"></script>
+<div class="toast" role="status"><i class="fa-solid fa-circle-check"></i><span></span></div>
+<template id="rippleTemplate"><span class="ripple"></span></template>
+
 </body>
 </html>
